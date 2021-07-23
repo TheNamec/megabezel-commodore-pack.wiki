@@ -1,1 +1,1 @@
-Welcome to the megabezel-commodore-pack wiki!
+Wiki is under construction, for guides refer to https://retrogamingpacks.blogspot.com/p/how-to.html
